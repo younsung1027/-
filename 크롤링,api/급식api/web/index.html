@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>자운고등학교 주간 급식</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- 폰트 적용 (Pretendard) -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.8/dist/web/static/pretendard.css" />
+</head>
+<body>
+    <!-- 배경 애니메이션 요소 -->
+    <div class="bg-shape shape1"></div>
+    <div class="bg-shape shape2"></div>
+    <div class="bg-shape shape3"></div>
+
+    <main class="container">
+        <header>
+            <h1>🍱 자운고등학교 급식</h1>
+            <p class="subtitle">원하는 시작 날짜를 선택하여 일주일 식단을 확인하세요!</p>
+            
+            <div class="controls-container">
+                <label for="start-date-picker">시작 날짜 :</label>
+                <input type="date" id="start-date-picker" class="glass-input">
+            </div>
+        </header>
+
+        <div id="meal-cards-container" class="cards-grid">
+            <!-- 로딩 상태 표시 -->
+            <div class="card loading-card">
+                <div class="spinner"></div>
+                <p>급식 정보를 불러오는 중...</p>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
